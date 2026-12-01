@@ -1,0 +1,36 @@
+import { HrQuestion } from '../types/portal';
+
+export const HR_QUESTIONS: HrQuestion[] = [
+  { num: 1, level: 'easy', q: 'Tell me about yourself.', a: 'My name is Pujitha. I am a Computer Science student. I am interested in learning new technologies and improving my programming skills. I am hardworking, self-motivated, and always ready to learn new things.' },
+  { num: 2, level: 'easy', q: 'What are your strengths?', a: 'My strengths are positive thinking, time management, problem-solving, teamwork, and willingness to learn.' },
+  { num: 3, level: 'easy', q: 'What is your weakness?', a: 'Sometimes I take more time to complete a task because I want to do it correctly. I am improving my speed and time management.' },
+  { num: 4, level: 'easy', q: 'Why should we hire you?', a: 'You should hire me because I am a quick learner, hardworking, and interested in improving my skills. I will give my best to the company.' },
+  { num: 5, level: 'easy', q: 'Why do you want to join our company?', a: 'I want to join your company because it provides good learning opportunities, career growth, and a chance to work on real-time projects.' },
+  { num: 6, level: 'easy', q: 'What are your career goals?', a: 'My short-term goal is to get a good job in a reputed company. My long-term goal is to become an experienced professional and achieve a good position.' },
+  { num: 7, level: 'easy', q: 'Are you comfortable working in a team?', a: 'Yes, I am comfortable working in a team. I like sharing ideas, helping others, and learning from team members.' },
+  { num: 8, level: 'easy', q: 'How do you handle pressure?', a: 'I stay calm, understand the problem, divide the work into small tasks, and complete them one by one.' },
+  { num: 9, level: 'easy', q: 'Are you willing to relocate?', a: 'Yes, I am willing to relocate if the job provides good learning and career opportunities.' },
+  { num: 10, level: 'easy', q: 'Where do you see yourself in five years?', a: 'In five years, I see myself as a skilled professional with good technical knowledge and experience, contributing to the growth of the company.' },
+
+  { num: 11, level: 'medium', q: 'What motivates you?', a: 'Learning new things, achieving my goals, and improving my skills motivate me.' },
+  { num: 12, level: 'medium', q: 'What do you know about our company?', a: 'I understand that your company works in the technology field and provides services and solutions to customers. I would like to learn more and contribute to its success.' },
+  { num: 13, level: 'medium', q: 'How do you manage your time?', a: 'I prepare a list of tasks, give priority to important work, and complete each task within the given time.' },
+  { num: 14, level: 'medium', q: 'What is your biggest achievement?', a: 'My biggest achievement is completing my academic projects and improving my technical and communication skills through continuous learning.' },
+  { num: 15, level: 'medium', q: 'Do you prefer working alone or in a team?', a: 'I am comfortable with both. I can complete individual tasks independently and also work with a team when needed.' },
+  { num: 16, level: 'medium', q: 'How do you handle criticism?', a: 'I take criticism positively, understand my mistakes, and try to improve my performance.' },
+  { num: 17, level: 'medium', q: 'What makes you different from other candidates?', a: 'I am willing to learn, accept challenges, and work hard to achieve my goals. I always try to improve myself.' },
+  { num: 18, level: 'medium', q: 'Are you ready to learn new technologies?', a: 'Yes, I am always interested in learning new technologies because technology keeps changing.' },
+  { num: 19, level: 'medium', q: 'What do you expect from our company?', a: 'I expect a good learning environment, opportunities to improve my skills, and guidance from experienced professionals.' },
+  { num: 20, level: 'medium', q: 'What is success according to you?', a: 'Success means achieving our goals through hard work, continuous learning, and dedication.' },
+
+  { num: 21, level: 'hard', q: 'How do you solve a problem?', a: 'First, I understand the problem, identify the reason, think of possible solutions, and choose the best solution.' },
+  { num: 22, level: 'hard', q: "What will you do if you don't know the answer to a question?", a: "I will honestly say that I don't know the answer, but I am willing to learn and understand it." },
+  { num: 23, level: 'hard', q: 'Why did you choose Computer Science?', a: 'I chose Computer Science because I am interested in technology, programming, and solving real-world problems.' },
+  { num: 24, level: 'hard', q: 'What do you know about teamwork?', a: 'Teamwork means working together, sharing responsibilities, supporting team members, and achieving a common goal.' },
+  { num: 25, level: 'hard', q: 'Are you willing to work night shifts?', a: "Yes, I am willing to work in shifts based on the company's requirements." },
+  { num: 26, level: 'hard', q: 'How do you handle failure?', a: 'I take failure as a learning opportunity. I understand my mistakes and try again with better preparation.' },
+  { num: 27, level: 'hard', q: 'What are your hobbies?', a: 'My hobbies are listening to music, learning new things, and spending time improving my knowledge.' },
+  { num: 28, level: 'hard', q: 'What is your expected salary?', a: "As a fresher, my main focus is learning and gaining experience. I am comfortable with the salary offered according to the company's standards." },
+  { num: 29, level: 'hard', q: 'Do you have any questions for us?', a: 'Yes, I would like to know about the training process and learning opportunities available for freshers in your company.' },
+  { num: 30, level: 'hard', q: 'Why should we select you as a fresher?', a: 'As a fresher, I have a strong interest in learning and developing my skills. I am adaptable, hardworking, and ready to take responsibility.' },
+];
